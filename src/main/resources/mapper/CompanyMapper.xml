@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.zhuyin.app.mapper.CompanyMapper">
+
+
+
+    <!--级联查询：查询全部毕业生信息，级联查询User的信息-->
+    <resultMap id="selectCompanyWithUserByJoinMap" type="Company">
+
+        <!--级联查询时，必须对全部字段进行映射，即使ORM同名-->
+        <id column="id" property="id" />
+        <result column="user_id" property="userId" />
+        <result column="company_name" property="companyName" />
+        <result column="name" property="name" />
+        <result column="gender" property="gender" />
+        <result column="phone" property="phone" />
+        <result column="email" property="email" />
+        <result column="address" property="address" />
+
+        <!--association标签用于配置一对一关系下的关联字段-->
+        <association javaType="User" property="user" column="userId" jdbcType="VARCHAR">
+            <!--关联属性类型中的全部属性也需要全部配置一遍-->
+            <id column="user_id" property="userId"/>
+            <result column="type" property="type" />
+            <result column="avatar" property="avatar"/>
+            <result column="username" property="username"/>
+            <result column="password" property="password"/>
+            <result column="state" property="state"/>
+            <result column="create_time" property="createTime"/>
+        </association>
+    </resultMap>
+
+    <select id="selectCompanyWithUserByJoin" resultMap="selectCompanyWithUserByJoinMap">
+        select c.id,
+               c.user_id,
+               c.name,
+               c.gender,
+               c.phone,
+               c.email,
+               c.address,
+               c.company_name,
+               u.id,
+               u.user_id,
+               u.type,
+               u.avatar,
+               u.username,
+               u.password,
+               u.state,
+               u.create_time
+        from eis.company c
+                 left join eis.user u on c.user_id = u.user_id
+    </select>
+
+    <!--根据用户唯一标识 更新公司信息 -->
+    <update id="updateByUserId">
+        update company s
+        <set>
+            <if test='companyName != null'> s.company_name = #{companyName},</if>
+            <if test='name != null'> s.name = #{name},</if>
+            <if test='gender != null'> s.gender = #{gender},</if>
+            <if test='phone != null'> s.phone = #{phone},</if>
+            <if test='email != null'> s.email = #{email},</if>
+            <if test='address != null'> s.address = #{address},</if>
+        </set>
+        <where>
+            s.user_id = #{userId}
+        </where>
+    </update>
+
+
+</mapper>

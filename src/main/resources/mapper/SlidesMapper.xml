@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.zhuyin.app.mapper.SlidesMapper">
+
+    <update id="edit">
+        update slides s
+        <set>
+            <if test='title != null'> s.title = #{title},</if>
+            <if test='content != null'> s.content = #{content},</if>
+            <if test='url != null'> s.url = #{url},</if>
+            <if test='href != null'> s.href = #{href},</if>
+            <if test='author != null'> s.author = #{author},</if>
+            <if test='hits != null'> s.hits = #{href},</if>
+            <if test='updateTime != null'> s.update_time = #{updateTime},</if>
+        </set>
+        <where>
+            s.id = #{id}
+        </where>
+    </update>
+
+</mapper>

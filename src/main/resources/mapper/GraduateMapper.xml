@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.zhuyin.app.mapper.GraduateMapper">
+
+
+
+    <!--级联查询：查询全部毕业生信息，级联查询User的信息-->
+    <resultMap id="listByJoinMap" type="Graduate">
+
+        <!--级联查询时，必须对全部字段进行映射，即使ORM同名-->
+        <id column="id" property="id" />
+        <result column="user_id" property="userId" />
+        <result column="real_name" property="realName" />
+        <result column="gender" property="gender" />
+        <result column="phone" property="phone" />
+        <result column="email" property="email" />
+        <result column="profession" property="profession" />
+        <result column="emp_class" property="empClass" />
+        <result column="grade" property="grade" />
+
+        <!--association标签用于配置一对一关系下的关联字段-->
+        <association javaType="User" property="user" column="userId" jdbcType="VARCHAR">
+            <!--关联属性类型中的全部属性也需要全部配置一遍-->
+            <id column="user_id" property="userId"/>
+            <result column="type" property="type" />
+            <result column="avatar" property="avatar"/>
+            <result column="username" property="username"/>
+            <result column="password" property="password"/>
+            <result column="state" property="state"/>
+            <result column="create_time" property="createTime"/>
+        </association>
+    </resultMap>
+
+    <select id="listGraduateByJoin" resultMap="listByJoinMap">
+        select g.id,
+               g.user_id,
+               g.real_name,
+               g.gender,
+               g.phone,
+               g.email,
+               g.profession,
+               g.emp_class,
+               g.grade,
+               u.id,
+               u.user_id,
+               u.type,
+               u.avatar,
+               u.username,
+               u.password,
+               u.state,
+               u.create_time
+        from eis.graduate g
+                 left join eis.user u on g.user_id = u.user_id
+    </select>
+
+    <update id="updateByUserId">
+        update graduate s
+        <set>
+            <if test='realName != null'> s.real_name = #{realName},</if>
+            <if test='gender != null'> s.gender = #{gender},</if>
+            <if test='phone != null'> s.phone = #{phone},</if>
+            <if test='email != null'> s.email = #{email},</if>
+            <if test='profession != null'> s.profession = #{profession},</if>
+            <if test='empClass != null'> s.emp_class = #{empClass},</if>
+            <if test='grade != null'> s.grade = #{grade},</if>
+        </set>
+        <where>
+            s.user_id = #{userId}
+        </where>
+    </update>
+
+
+
+</mapper>

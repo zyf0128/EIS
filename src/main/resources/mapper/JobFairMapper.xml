@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.zhuyin.app.mapper.JobFairMapper">
+
+    <update id="edit">
+        update job_fair s
+        <set>
+            <if test='company != null'> s.company = #{company},</if>
+            <if test='school != null'> s.school = #{school},</if>
+            <if test='heldDate != null'> s.held_date = #{heldDate},</if>
+            <if test='title != null'> s.title = #{title},</if>
+            <if test='place != null'> s.place = #{place},</if>
+            <if test='detail != null'> s.detail = #{detail},</if>
+            <if test='time != null'> s.time = #{time},</if>
+            <if test='hits != null'> s.hits = #{hits},</if>
+            <if test='updateTime != null'> s.update_time = #{updateTime},</if>
+        </set>
+        <where>
+            s.id = #{id}
+        </where>
+    </update>
+
+
+
+
+
+</mapper>

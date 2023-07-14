@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="450b17c1-728f-4a9c-a114-84a3156f8f6a" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="localRepository" value="D:\Maven\apache-maven-3.6.0-bin\reposatary" />
+        <option name="mavenHome" value="$PROJECT_DIR$/../../Maven/apache-maven-3.6.0-bin/apache-maven-3.6.0" />
+        <option name="useMavenConfig" value="true" />
+        <option name="userSettingsFile" value="D:\Maven\apache-maven-3.6.0-bin\apache-maven-3.6.0\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectId" id="2OQ9mkAW0nMfPowi827NWkuBx4i" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Workspace/javabook-05&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;项目&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.gitee.ui.GiteeSettingsConfigurable&quot;,
+    &quot;settings.editor.splitter.proportion&quot;: &quot;0.2279709&quot;,
+    &quot;spring.configuration.checksum&quot;: &quot;4925b447f7df5d8cb88f3041e1e86b85&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\JavaCode\EIS\src\main\java\com\zhuyin\app\service\impl" />
+      <recent name="D:\JavaCode\EIS\src\main\java\com\zhuyin\app\service" />
+      <recent name="D:\JavaCode\EIS\src\main\java\com\zhuyin\app\mapper" />
+      <recent name="D:\JavaCode\EIS\src\main\java\com\zhuyin\app\entity" />
+      <recent name="D:\JavaCode\EIS\src\main\java\com\zhuyin\app\controller" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\JavaCode\EIS\src\main\resources\mapper" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.zhuyin.app.controller" />
+      <recent name="com.zhuyin.app.entity" />
+      <recent name="com.zhuyin.app" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.Application">
+    <configuration name="MPUtil" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.zhuyin.app.mp.MPUtil" />
+      <module name="EIS" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.zhuyin.app.mp.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="eis.sql" type="DatabaseScript" editBeforeRun="true" temporary="true" nameIsGenerated="true">
+      <script-file value="$PROJECT_DIR$/src/main/resources/eis.sql" />
+      <script-mode>FILE</script-mode>
+      <method v="2" />
+    </configuration>
+    <configuration name="Application" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="EIS" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.zhuyin.app.Application" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.zhuyin.app.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.Application" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="450b17c1-728f-4a9c-a114-84a3156f8f6a" name="Changes" comment="" />
+      <created>1681482103828</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1681482103828</updated>
+      <workItem from="1681482105103" duration="1887000" />
+      <workItem from="1681514400807" duration="3130000" />
+      <workItem from="1681542623602" duration="1223000" />
+      <workItem from="1681604275806" duration="6602000" />
+      <workItem from="1681620212726" duration="8624000" />
+      <workItem from="1681689213964" duration="8537000" />
+      <workItem from="1681711490402" duration="6433000" />
+      <workItem from="1681776274732" duration="134000" />
+      <workItem from="1681778893617" duration="15119000" />
+      <workItem from="1681822248958" duration="5819000" />
+      <workItem from="1681862559272" duration="125000" />
+      <workItem from="1681862701570" duration="4722000" />
+      <workItem from="1681880137979" duration="12888000" />
+      <workItem from="1681905598974" duration="229000" />
+      <workItem from="1681905850474" duration="3824000" />
+      <workItem from="1681951076213" duration="7346000" />
+      <workItem from="1681976107264" duration="12021000" />
+      <workItem from="1682041509874" duration="15002000" />
+      <workItem from="1682061467073" duration="16738000" />
+      <workItem from="1682122682392" duration="9209000" />
+      <workItem from="1682141405196" duration="986000" />
+      <workItem from="1682142424810" duration="205000" />
+      <workItem from="1682143626051" duration="5299000" />
+      <workItem from="1682163421240" duration="1677000" />
+      <workItem from="1682211829671" duration="2502000" />
+      <workItem from="1682297022004" duration="4854000" />
+      <workItem from="1682317409914" duration="9631000" />
+      <workItem from="1682343763541" duration="1633000" />
+      <workItem from="1682383368561" duration="1745000" />
+      <workItem from="1682388539758" duration="8231000" />
+      <workItem from="1682467975374" duration="16000" />
+      <workItem from="1682468243322" duration="12201000" />
+      <workItem from="1682497948053" duration="9219000" />
+      <workItem from="1682555881315" duration="1598000" />
+      <workItem from="1682735062519" duration="2427000" />
+      <workItem from="1682749786461" duration="1263000" />
+      <workItem from="1682768338915" duration="1591000" />
+      <workItem from="1682818304170" duration="1243000" />
+      <workItem from="1682904160406" duration="631000" />
+      <workItem from="1683080945184" duration="853000" />
+      <workItem from="1683181369693" duration="3323000" />
+      <workItem from="1683198410970" duration="1038000" />
+      <workItem from="1683353864255" duration="28000" />
+      <workItem from="1683425112834" duration="1620000" />
+      <workItem from="1683439072651" duration="3272000" />
+      <workItem from="1683511934555" duration="1326000" />
+      <workItem from="1683533779846" duration="250000" />
+      <workItem from="1683545854639" duration="1575000" />
+      <workItem from="1683585331666" duration="1317000" />
+      <workItem from="1683596264267" duration="1170000" />
+      <workItem from="1683705745246" duration="2348000" />
+      <workItem from="1683713462996" duration="317000" />
+      <workItem from="1683762390861" duration="595000" />
+      <workItem from="1683766284285" duration="10201000" />
+      <workItem from="1683850651189" duration="14497000" />
+      <workItem from="1683873828428" duration="1919000" />
+      <workItem from="1683887183693" duration="48000" />
+      <workItem from="1683935458395" duration="1806000" />
+      <workItem from="1683974213712" duration="627000" />
+      <workItem from="1683985147834" duration="2238000" />
+      <workItem from="1684069580065" duration="140000" />
+      <workItem from="1684112006347" duration="453000" />
+      <workItem from="1684197636672" duration="810000" />
+      <workItem from="1684204074907" duration="595000" />
+      <workItem from="1684221274193" duration="17136000" />
+      <workItem from="1684312393535" duration="598000" />
+      <workItem from="1684314706547" duration="597000" />
+      <workItem from="1684326209708" duration="3470000" />
+      <workItem from="1684365551282" duration="3518000" />
+      <workItem from="1684420222538" duration="756000" />
+      <workItem from="1684491483491" duration="301000" />
+      <workItem from="1684561242473" duration="4047000" />
+      <workItem from="1684590736326" duration="1374000" />
+      <workItem from="1684626020930" duration="2550000" />
+      <workItem from="1684804456670" duration="163000" />
+      <workItem from="1684849810125" duration="684000" />
+      <workItem from="1684941914123" duration="298000" />
+      <workItem from="1685019219554" duration="292000" />
+      <workItem from="1685019825471" duration="2787000" />
+      <workItem from="1685103984220" duration="749000" />
+      <workItem from="1685232687510" duration="650000" />
+      <workItem from="1685324597426" duration="321000" />
+      <workItem from="1685793858185" duration="12000" />
+      <workItem from="1685802085391" duration="395000" />
+      <workItem from="1686717727906" duration="133000" />
+      <workItem from="1687688957828" duration="96000" />
+      <workItem from="1687689069033" duration="135000" />
+      <workItem from="1688690042954" duration="458000" />
+      <workItem from="1688690520949" duration="1689000" />
+      <workItem from="1688868594209" duration="820000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

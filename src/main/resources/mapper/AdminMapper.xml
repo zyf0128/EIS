@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.zhuyin.app.mapper.AdminMapper">
+
+
+    <!--级联查询：查询全部管理员用户的信息，级联查询User的信息-->
+    <resultMap id="listAdminWithByJoinMap" type="Admin">
+
+        <!--级联查询时，必须对全部字段进行映射，即使ORM同名-->
+        <id column="id" property="id" />
+        <result column="user_id" property="userId" />
+        <result column="phone" property="phone" />
+        <result column="email" property="email" />
+
+        <!--association标签用于配置一对一关系下的关联字段-->
+        <association javaType="User" property="user" column="userId" jdbcType="VARCHAR">
+            <!--关联属性类型中的全部属性也需要全部配置一遍-->
+            <id column="id" property="id"/>
+            <result column="user_id" property="userId"/>
+            <result column="type" property="type" />
+            <result column="avatar" property="avatar"/>
+            <result column="username" property="username"/>
+            <result column="password" property="password"/>
+            <result column="state" property="state"/>
+            <result column="create_time" property="createTime"/>
+        </association>
+    </resultMap>
+
+<!--   级联查询 管理员(admin) 和 用户（user） 表-->
+    <select id="listAdminWithByJoin" resultMap="listAdminWithByJoinMap">
+        select a.id,
+               a.user_id,
+               a.phone,
+               a.email,
+               u.id,
+               u.user_id,
+               u.type,
+               u.avatar,
+               u.username,
+               u.password,
+               u.state,
+               u.create_time
+        from eis.admin a
+                 left join eis.user u on a.user_id = u.user_id
+    </select>
+
+
+<!--    管理员更新-->
+    <update id="edit">
+        update admin s
+        <set>
+            <if test='phone != null'> s.phone = #{phone},</if>
+            <if test='email != null'> s.email = #{email},</if>
+        </set>
+        <where>
+            s.user_id = #{userId}
+        </where>
+    </update>
+
+</mapper>

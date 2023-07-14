@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.zhuyin.app.mapper.ResumeMapper">
+
+    <update id="edit">
+        update resume s
+        <set>
+            <if test='name != null'> s.name = #{name},</if>
+            <if test='gender != null'> s.gender = #{gender},</if>
+            <if test='age != null'> s.age = #{age},</if>
+            <if test='idNumber != null'> s.id_number = #{idNumber},</if>
+            <if test='nation != null'> s.nation = #{nation},</if>
+            <if test='mailbox != null'> s.mailbox = #{mailbox},</if>
+            <if test='phone != null'> s.phone = #{phone},</if>
+            <if test='politicalOutlook != null'> s.political_outlook = #{politicalOutlook},</if>
+            <if test='major != null'> s.major = #{major},</if>
+            <if test='education != null'> s.education = #{education},</if>
+            <if test='jobIntention != null'> s.job_intention = #{jobIntention},</if>
+            <if test='expSalary != null'> s.exp_salary = #{expSalary},</if>
+            <if test='skill != null'> s.skill = #{skill},</if>
+            <if test='honor != null'> s.honor = #{honor},</if>
+            <if test='updateTime != null'> s.updateTime = #{updateTime},</if>
+            <if test='resumeFile != null'> s.resume_file = #{resumeFile},</if>
+        </set>
+        <where>
+            s.user_id = #{userId}
+        </where>
+    </update>
+</mapper>
